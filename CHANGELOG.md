@@ -4,7 +4,7 @@ All notable changes to the ATLAS desktop app. Versions are the installers publis
 
 | Version | Date | In one line |
 |---|---|---|
-| [Next](#next--not-released-yet) | — | Replays that play, a search that finds drivers and circuits, plainer words everywhere |
+| [0.1.10](#0110--2026-12-08) | 2026-12-08 | Replays that play, a search that finds drivers and circuits, plainer words everywhere, a first Mac build |
 | [0.1.9](#019--2026-11-02) | 2026-11-02 | A TV delay that holds all race, a play bar that folds away, the right qualifying drop zone |
 | [0.1.8](#018--2026-10-31) | 2026-10-31 | Stay signed in to F1 TV, share any view as a card, a tidier comparison |
 | [0.1.7](#017--2026-10-31) | 2026-10-31 | Long runs rebuilt, a strategy simulator that runs on real data, and a calmer Analyze header |
@@ -18,9 +18,13 @@ All notable changes to the ATLAS desktop app. Versions are the installers publis
 
 ---
 
-## Next — not released yet
+## 0.1.10 — 2026-12-08
 
-Done since 0.1.9 and coming in the next installer.
+Everything changed since 0.1.9. On Windows, install it over any earlier version, or accept the update prompt from 0.1.1 or later; sessions and layouts stay.
+
+### Mac
+
+- **ATLAS for Mac, a preview.** For Macs with Apple Silicon (M1 or later) on macOS 13 Ventura or newer. It is not yet signed with an Apple developer certificate and does not update itself yet; the [README](README.md#on-a-mac-preview) says how to open it the first time.
 
 ### Pitwall
 

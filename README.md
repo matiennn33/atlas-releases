@@ -9,7 +9,7 @@ A free Formula 1 desktop app for Windows and Mac: the official live timing while
 
 <p align="center">
   <a href="https://github.com/matiennn33/atlas-releases/releases/latest/download/ATLAS-Setup.exe"><strong>⬇ Download for Windows</strong></a>
-  &nbsp;·&nbsp; <a href="https://github.com/matiennn33/atlas-releases/releases/download/v0.1.10-mac/ATLAS-mac-arm64.dmg"><strong>⬇ Download for Mac</strong></a> (Apple Silicon, preview)
+  &nbsp;·&nbsp; <a href="https://github.com/matiennn33/atlas-releases/releases/download/v0.1.10/ATLAS-mac-arm64.dmg"><strong>⬇ Download for Mac</strong></a> (Apple Silicon, preview)
   &nbsp;·&nbsp; <a href="https://github.com/matiennn33/atlas-releases/releases/latest">Latest release</a>
   &nbsp;·&nbsp; <a href="CHANGELOG.md">Changelog</a>
   &nbsp;·&nbsp; <a href="https://atlasf1.app">atlasf1.app</a>
@@ -110,7 +110,7 @@ The TV shows you a few cars. ATLAS shows you every one of them: where they are, 
 
 ### On a Mac (preview)
 
-1. **[Download `ATLAS-mac-arm64.dmg`](https://github.com/matiennn33/atlas-releases/releases/download/v0.1.10-mac/ATLAS-mac-arm64.dmg)** (about 330 MB). It is for Macs with Apple Silicon (M1 or later) on macOS 13 Ventura or newer; Intel Macs are not supported yet.
+1. **[Download `ATLAS-mac-arm64.dmg`](https://github.com/matiennn33/atlas-releases/releases/download/v0.1.10/ATLAS-mac-arm64.dmg)** (about 330 MB). It is for Macs with Apple Silicon (M1 or later) on macOS 13 Ventura or newer; Intel Macs are not supported yet.
 2. Open the disk image and drag **ATLAS** into **Applications**.
 3. The Mac build is not yet signed with an Apple developer certificate, so the first time macOS says it cannot check the app. Close the message, open **System Settings ▸ Privacy & Security**, scroll to *ATLAS was blocked* and choose **Open Anyway**. macOS remembers the choice.
 4. The Mac build does not update itself yet: download the newest disk image from this page when a new version is out. Your sessions and layouts stay.
