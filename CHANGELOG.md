@@ -4,6 +4,7 @@ All notable changes to the ATLAS desktop app. Versions are the installers publis
 
 | Version | Date | In one line |
 |---|---|---|
+| [0.1.11](#0111--2026-12-09) | 2026-12-09 | Analyse any session without a sign-in, a multi-camera wall, Radio Gate |
 | [0.1.10](#0110--2026-12-08) | 2026-12-08 | Replays that play, a search that finds drivers and circuits, plainer words everywhere, a first Mac build |
 | [0.1.9](#019--2026-11-02) | 2026-11-02 | A TV delay that holds all race, a play bar that folds away, the right qualifying drop zone |
 | [0.1.8](#018--2026-10-31) | 2026-10-31 | Stay signed in to F1 TV, share any view as a card, a tidier comparison |
@@ -15,6 +16,30 @@ All notable changes to the ATLAS desktop app. Versions are the installers publis
 | [0.1.2](#012--2026-10-24) | 2026-10-24 | A download link that always points at the newest build |
 | [0.1.1](#011--2026-10-24) | 2026-10-24 | Updates from inside the app, signed |
 | [0.1.0](#010--2026-10-24) | 2026-10-24 | First public release |
+
+---
+
+## 0.1.11 — 2026-12-09
+
+Everything changed since 0.1.10. On Windows, install it over any earlier version, or accept the update prompt from 0.1.1 or later; on a Mac, open the new disk image and drag ATLAS over the old one. Sessions and layouts stay.
+
+### Analyze
+
+- **No sign-in needed to analyse a session.** Since October Formula 1 opens its timing archive only to an F1 TV sign-in. When you are not signed in, ATLAS now downloads any session from 2023 on from [OpenF1](https://openf1.org)'s free archive instead: laps, sectors, telemetry, positions, tyres, pit stops, race control and team radio. A session is there about half an hour after the chequered flag. Signed in, ATLAS still asks Formula 1's own archive first, which carries a little more (mini-sectors, the session clock).
+- **Results notifications need no sign-in either.** The "session finished" notice downloads the session and opens the two cars that decided it, with or without F1 TV.
+- **Clearer failures.** A download cut off half way is retried; a session that still cannot be read says so, instead of opening half empty.
+
+### Pitwall
+
+- **Multi-camera wall.** A new *Multi-camera* panel shows the international broadcast, several drivers' onboards and the pit lane at once, held in sync with the timing. Pick the cameras from its menu; cars with no onboard feed are marked. One camera can lead large while the others line up beside it. Video uses your own F1 TV subscription.
+- **Radio Gate.** While a team radio plays, the commentary under it is lowered, and the gate lets through the driver's voice rather than the engine noise around it.
+- **Every monitor used.** *Windows ▸ Other monitors* lists your other screens: fill one with cameras, or open an empty board on it, in one click.
+- **Streams that come back.** Retrying a stopped camera now asks F1 TV for a new stream address, so a stream that timed out plays again instead of failing the same way.
+
+### Everywhere
+
+- **Menus rebuilt.** Every drop-down opens where it fits on screen, is fully keyboard driven and finds an item as you type, accents ignored.
+- **Head to head, rebuilt.** Pick any two drivers from the roster (or a suggested duel): the score of the races they entered together, their careers side by side and the seasons they shared.
 
 ---
 

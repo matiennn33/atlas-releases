@@ -9,7 +9,7 @@ A free Formula 1 desktop app for Windows and Mac: the official live timing while
 
 <p align="center">
   <a href="https://github.com/matiennn33/atlas-releases/releases/latest/download/ATLAS-Setup.exe"><strong>⬇ Download for Windows</strong></a>
-  &nbsp;·&nbsp; <a href="https://github.com/matiennn33/atlas-releases/releases/download/v0.1.10/ATLAS-mac-arm64.dmg"><strong>⬇ Download for Mac</strong></a> (Apple Silicon, preview)
+  &nbsp;·&nbsp; <a href="https://github.com/matiennn33/atlas-releases/releases/download/v0.1.11/ATLAS-mac-arm64.dmg"><strong>⬇ Download for Mac</strong></a> (Apple Silicon, preview)
   &nbsp;·&nbsp; <a href="https://github.com/matiennn33/atlas-releases/releases/latest">Latest release</a>
   &nbsp;·&nbsp; <a href="CHANGELOG.md">Changelog</a>
   &nbsp;·&nbsp; <a href="https://atlasf1.app">atlasf1.app</a>
@@ -49,7 +49,7 @@ The TV shows you a few cars. ATLAS shows you every one of them: where they are, 
 - **Every car on the track map.** Live positions on the official circuit outline, battles highlighted, DRS zones marked.
 - **Race control, flags and safety car.** Decisions, investigations, penalties and track-limits strikes as they are published.
 - **Team radio.** The radio messages as they come in, with transcripts written on your computer.
-- **Onboard camera and broadcast** windows next to the data (F1 TV subscription).
+- **Onboard cameras and the broadcast** next to the data: several at once, in sync with the timing, on any monitor, with the commentary lowered under team radio (F1 TV subscription).
 - **Weather at the circuit.** Air and track temperature, wind, humidity, pressure, rain, plus the radar.
 - **Strategy, tyres and energy.** Tyre degradation, pit windows, battery and power use per car.
 - **Championship prediction and standings** updated lap by lap from the running order.
@@ -106,11 +106,11 @@ The TV shows you a few cars. ATLAS shows you every one of them: where they are, 
 1. **[Download `ATLAS-Setup.exe`](https://github.com/matiennn33/atlas-releases/releases/latest/download/ATLAS-Setup.exe)** (about 300 MB).
 2. Run it. It installs for your user only, no administrator rights needed, and puts ATLAS in the Start menu and on the desktop.
 3. If **Windows SmartScreen** stops the installer, choose **More info**, then **Run anyway**. The installer is not yet signed with a paid publisher certificate; the message says nothing else. Every release lists the installer's SHA-256 so you can check what you downloaded.
-4. Open ATLAS, choose a weekend and a session. For live timing and for downloading a session you do not have yet, sign in with your F1 TV account under *Settings ▸ Live timing*: Formula 1 asks for that sign-in on its own feed.
+4. Open ATLAS, choose a weekend and a session. Past sessions download without any account. For live timing and the onboard cameras, sign in with your F1 TV account under *Settings ▸ Live timing*: Formula 1 asks for that sign-in on its own feed.
 
 ### On a Mac (preview)
 
-1. **[Download `ATLAS-mac-arm64.dmg`](https://github.com/matiennn33/atlas-releases/releases/download/v0.1.10/ATLAS-mac-arm64.dmg)** (about 330 MB). It is for Macs with Apple Silicon (M1 or later) on macOS 13 Ventura or newer; Intel Macs are not supported yet.
+1. **[Download `ATLAS-mac-arm64.dmg`](https://github.com/matiennn33/atlas-releases/releases/download/v0.1.11/ATLAS-mac-arm64.dmg)** (about 330 MB). It is for Macs with Apple Silicon (M1 or later) on macOS 13 Ventura or newer; Intel Macs are not supported yet.
 2. Open the disk image and drag **ATLAS** into **Applications**.
 3. The Mac build is not yet signed with an Apple developer certificate, so the first time macOS says it cannot check the app. Close the message, open **System Settings ▸ Privacy & Security**, scroll to *ATLAS was blocked* and choose **Open Anyway**. macOS remembers the choice.
 4. The Mac build does not update itself yet: download the newest disk image from this page when a new version is out. Your sessions and layouts stay.
@@ -123,8 +123,8 @@ Sessions, layouts and logs live in `~/Library/Application Support/ATLAS Telemetr
 |---|---|
 | **System** | Windows 10 or 11, 64-bit, or a Mac with Apple Silicon on macOS 13 or newer (preview). There is no Linux, phone or tablet version. |
 | **Disk** | About 1 GB installed, plus the sessions you download (a race weekend with telemetry is a few hundred MB). |
-| **Live timing and new sessions** | Your own active **F1 TV** subscription, signed in inside the app. Sessions already in your library replay and analyse without it. |
-| **Network** | Only to Formula 1's live timing and archive, the Jolpica results archive, Open-Meteo weather and the FIA documents site, all from your computer. ATLAS has no servers of its own. |
+| **Live timing and video** | Your own active **F1 TV** subscription, signed in inside the app. Downloading and analysing past sessions needs no account. |
+| **Network** | Only to Formula 1's live timing and archive, the OpenF1 archive, the Jolpica results archive, Open-Meteo weather and the FIA documents site, all from your computer. ATLAS has no servers of its own. |
 
 ### Updating
 
@@ -143,10 +143,10 @@ Uninstalling from Windows Settings removes the app and leaves your data folder i
 ## Questions
 
 **Do I need F1 TV?**
-For live timing, yes: ATLAS signs in with your own subscription, on your computer. Formula 1 also asks for an F1 TV sign-in to download a past session. Sessions already in your library replay without it, and the analysis is free.
+For live timing and the onboard cameras, yes: ATLAS signs in with your own subscription, on your computer. To download and analyse a past session, no: without a sign-in ATLAS reads sessions from 2023 on from the free OpenF1 archive, about half an hour after the flag.
 
 **Where does the data come from?**
-The official F1 live timing feed and its archive, read through [FastF1](https://github.com/theOehrly/Fast-F1), for every session since 2018. Results back to 1950 come from the [Jolpica](https://github.com/jolpica/jolpica-f1) archive. Weather comes from Open-Meteo.
+The official F1 live timing feed and its archive, read through [FastF1](https://github.com/theOehrly/Fast-F1), for every session since 2018, and, without an F1 TV sign-in, the free [OpenF1](https://openf1.org) archive for sessions from 2023 on. Results back to 1950 come from the [Jolpica](https://github.com/jolpica/jolpica-f1) archive. Weather comes from Open-Meteo.
 
 **Does ATLAS send anything anywhere?**
 No. There is no ATLAS account, no analytics and no telemetry about you. The app talks only to the data sources above, and your F1 TV sign-in stays on your machine.
